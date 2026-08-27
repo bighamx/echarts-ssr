@@ -93,4 +93,4 @@ const svgStr = renderOptionToSVG(option, 800, 600);
 
 ### 许可证
 
-MIT
+本项目采用 [Selective Freedom License (SFL) v1.0](https://github.com/bighamx/MIT-NoHuawei) 授权，详见 [LICENSE](LICENSE)。
